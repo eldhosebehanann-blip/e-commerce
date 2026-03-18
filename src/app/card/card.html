@@ -1,0 +1,9 @@
+<div class="card" style="width: 18rem; height: 800px; margin: 10px;">
+  <img src="{{ product.image }}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{ product.title }}  </h5>
+    <p class="card-text">{{ product.description }}</p>
+    <p class="card-text"> ${{ product.price }}rs</p>
+    <button class="btn" [routerLink]="['/productdetails',product.id]">Grab Now</button>
+  </div>
+</div>

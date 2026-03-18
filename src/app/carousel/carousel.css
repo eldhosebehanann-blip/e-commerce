@@ -1,0 +1,11 @@
+.carousel-inner{
+    height: 450px;
+     margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.carousel-inner img{
+    height: 450px;
+    width: 100%;
+    object-fit: cover;
+}
